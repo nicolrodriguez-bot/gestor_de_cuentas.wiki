@@ -21,6 +21,4 @@ Plataforma web para repartir gastos en grupo y llevar las cuentas de todos, al e
 Funcionalidad aproximada: **55%**. Versión actual: `v0.1.0`. El detalle de qué está hecho y qué falta está en las [[historias de usuario|Historias-de-Usuario]].
 
 ## Equipo
-| Integrante | Rol |
-|---|---|
-| _completar_ | _completar_ |
+| Nicol Rodriguez | Encargada |
