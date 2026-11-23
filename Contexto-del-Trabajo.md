@@ -41,7 +41,7 @@ Una aplicación web donde los usuarios crean grupos, registran gastos compartido
 | Balances por persona | Hecho |
 | Simplificación de deudas (sugerencia de pagos) | Hecho |
 | Registro de pagos (liquidaciones) | Hecho |
-| División desigual o por porcentajes | Pendiente |
+| División desigual o por porcentajes | Hecho |
 | Inicio de sesión con Google o Auth0 | Pendiente |
 | Edición de gastos, categorías y exportación | Pendiente |
 | Notificaciones y recordatorios | Pendiente |
